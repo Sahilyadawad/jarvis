@@ -1,0 +1,6 @@
+api_key.txt
+notes.txt
+screenshots/
+__pycache__/
+*.pyc
+contacts.json

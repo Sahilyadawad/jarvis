@@ -1,0 +1,12 @@
+{
+  "wake_word": "jarvis",
+  "always_listening": false,
+  "follow_up_seconds": 20,
+  "whisper_model": "base.en",
+  "language": "en",
+  "voice": "Zira",
+  "speech_rate": 185,
+  "use_claude": true,
+  "claude_model": "claude-opus-5",
+  "threshold": 0.02
+}

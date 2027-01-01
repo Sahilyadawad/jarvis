@@ -1,0 +1,6 @@
+# Paste your Anthropic API key on the line below, replacing this whole file's
+# contents. It should start with sk-ant-. Save the file, then reopen Jarvis.
+#
+# Get one at: https://console.anthropic.com/settings/keys
+#
+# Keep this file private - anyone with the key can spend on your account.
